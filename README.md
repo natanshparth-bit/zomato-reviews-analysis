@@ -25,6 +25,49 @@ An end-to-end Product Analytics and Voice-of-Customer (VoC) case study analyzing
 - *Geographic Attribution Guardrail:* Regex named-entity extraction across Tier-1 metros (Bengaluru, Delhi NCR, Mumbai, Hyderabad, Lucknow) showed <0.3% explicit city mentions in free text—proving review text cannot proxy regional order volume.
 - *Seasonality Bias:* Sample reflects a late-December holiday window (Dec 25–30, 2026), capturing peak seasonal logistics load.
 
+
+## Step 3: Proposed UI Solutions & Mini-PRD
+
+### Feature 1 (P0): Transparent Pre-Cancellation Fee Breakdown & Instant Wallet Credit
+![Proposed Zomato Pre-Cancel Transparency Screen](zomato_figma_refund.png)
+
+- *Problem:* 26.0% of detractors cited opaque cancellation deductions and slow bank/UPI refund timelines.
+- *Solution:* Replace generic warning pop-ups with an itemized fee split (separating sunk restaurant prep costs from unassigned rider fees) and default to an instant 1-click *Zomato Money* credit option alongside standard UPI refund.
+- *Success Metrics:*
+  - Primary: -25% reduction in cancellation/refund 1-star Play Store reviews within 30 days.
+  - Secondary: >65% opt-in rate for instant Zomato Money credits (retaining GMV inside the ecosystem).
+  - Guardrail: Overall order cancellation rate must not increase by >0.5% (preventing moral hazard).
+
+### Feature 2 (P1): Dynamic Peak-Hour ETA Buffer & Proactive +15 Min SLA Credit
+![Proposed Zomato Proactive Delay Credit Screen](zomato_figma_delay.png)
+
+- *Problem:* 14.0% of detractors churned due to breached post-checkout ETAs and frustrating chatbot loops.
+- *Solution:* Trigger an automated apology card directly on the live tracking screen the moment an order breaches +15 mins past promised ETA, unlocking an instant ₹60 voucher without requiring customer support escalation.
+- *Success Metrics:*
+  - Primary: -20% reduction in ETA-related detractor reviews; -35% drop in "Where is my order?" (WISMO) support tickets.
+  - Guardrail: Net contribution margin per order remains positive via repeat-order lift.## Step 3: Proposed UI Solutions & Mini-PRD
+
+### Feature 1 (P0): Transparent Pre-Cancellation Fee Breakdown & Instant Wallet Credit
+![Proposed Zomato Pre-Cancel Transparency Screen](zomato_figma_refund.png)
+
+- *Problem:* 26.0% of detractors cited opaque cancellation deductions and slow bank/UPI refund timelines.
+- *Solution:* Replace generic warning pop-ups with an itemized fee split (separating sunk restaurant prep costs from unassigned rider fees) and default to an instant 1-click *Zomato Money* credit option alongside standard UPI refund.
+- *Success Metrics:*
+  - Primary: -25% reduction in cancellation/refund 1-star Play Store reviews within 30 days.
+  - Secondary: >65% opt-in rate for instant Zomato Money credits (retaining GMV inside the ecosystem).
+  - Guardrail: Overall order cancellation rate must not increase by >0.5% (preventing moral hazard).
+
+### Feature 2 (P1): Dynamic Peak-Hour ETA Buffer & Proactive +15 Min SLA Credit
+![Proposed Zomato Proactive Delay Credit Screen](zomato_figma_delay.png)
+
+- *Problem:* 14.0% of detractors churned due to breached post-checkout ETAs and frustrating chatbot loops.
+- *Solution:* Trigger an automated apology card directly on the live tracking screen the moment an order breaches +15 mins past promised ETA, unlocking an instant ₹60 voucher without requiring customer support escalation.
+- *Success Metrics:*
+  - Primary: -20% reduction in ETA-related detractor reviews; -35% drop in "Where is my order?" (WISMO) support tickets.
+  - Guardrail: Net contribution margin per order remains positive via repeat-order lift.
+
+
+
 ## Repository Artifacts
 - zomato_reviews_step1.ipynb — Live Play Store scraping, deduplication, and city-entity pipeline.
 - zomato_reviews_step2.ipynb — SQLite cohort root-cause queries, taxonomy classification, and Matplotlib visualization.
